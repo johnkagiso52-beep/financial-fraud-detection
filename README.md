@@ -103,5 +103,3 @@ Python, Jupyter Notebook, pandas, NumPy, Matplotlib, Seaborn, scikit-learn, imba
 
 **John Kagiso Moloantoa**
 
-Supervised coursework submitted to Dr Silas Verkijika, Sol Plaatje University.
-
