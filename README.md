@@ -83,6 +83,7 @@ XGBoost had a mean F1 of **96.67%** in 5-fold stratified cross-validation on the
 
 The dataset is not included in this repository. Download PaySim from [Kaggle](https://www.kaggle.com/datasets/ealaxi/paysim1), then update the `pd.read_csv()` path in the notebook to point to your copy.
 
+
 ## Repository structure
 
 ```
@@ -90,6 +91,7 @@ The dataset is not included in this repository. Download PaySim from [Kaggle](ht
 ├── Fraud_Detection_Presentation.pptx  # Project presentation
 └── README.md
 ```
+
 
 ## Presentation
 
