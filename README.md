@@ -79,10 +79,9 @@ XGBoost had a mean F1 of **96.67%** in 5-fold stratified cross-validation on the
 
 ## Getting started
 
-```bash
+Open `fraud_detection.ipynb` in Jupyter Notebook. It needs Python with the libraries listed under Tools (use scikit-learn 1.3.2 and imbalanced-learn 0.12.0).
 
 The dataset is not included in this repository. Download PaySim from [Kaggle](https://www.kaggle.com/datasets/ealaxi/paysim1), then update the `pd.read_csv()` path in the notebook to point to your copy.
-
 
 ## Repository structure
 
@@ -92,16 +91,17 @@ The dataset is not included in this repository. Download PaySim from [Kaggle](ht
 └── README.md
 ```
 
-
 ## Presentation
 
 [View the project slides](Fraud_Detection_Presentation.pptx)
 
 ## Tools
 
-Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn, imbalanced-learn, XGBoost, LightGBM, SHAP
+Python, Jupyter Notebook, pandas, NumPy, Matplotlib, Seaborn, scikit-learn, imbalanced-learn, XGBoost, LightGBM, SHAP
 
 ## Author
 
 **John Kagiso Moloantoa**
+
+Supervised coursework submitted to Dr Silas Verkijika, Sol Plaatje University.
 
